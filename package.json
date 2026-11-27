@@ -1,0 +1,28 @@
+{
+  "name": "tp-integrador-iv",
+  "version": "1.0.0",
+  "description": "Documentación y práctica básica con typescript",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx tsx app.ts",
+    "start": "node dist/app.js",
+    "build": "npx tsc"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sofi614/TP-Integrador-IV-alvarenga-sofia.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/sofi614/TP-Integrador-IV-alvarenga-sofia/issues"
+  },
+  "homepage": "https://github.com/sofi614/TP-Integrador-IV-alvarenga-sofia#readme",
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}
